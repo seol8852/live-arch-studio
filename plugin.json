@@ -1,0 +1,12 @@
+{
+  "name": "live-arch",
+  "displayName": "Live Arch Studio",
+  "version": "2.0.0",
+  "description": "실시간 코드베이스 아키텍처 그래프(레이어·포스·히트맵), 변경 영향권(Blast Radius), AI 에이전트 5단계 하네스 실행 흐름을 사이드 패널에서 시각화합니다.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Live Arch 사이드 패널을 열어서 아키텍처 그래프를 보여줘",
+    "Live Arch에서 특정 프로젝트 폴더를 실시간 추적하도록 전환해 줘",
+    "현재 워크스페이스에 Live Arch 에이전트 추적 훅(hooks.json)을 연결해 줘"
+  ]
+}

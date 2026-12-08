@@ -1,0 +1,15 @@
+# Live Arch runtime state & temp files
+.live-arch/
+**/.live-arch/
+*.tmp
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dependencies & logs
+node_modules/
+*.log

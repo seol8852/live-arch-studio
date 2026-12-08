@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "live-arch-studio": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/mcp-plugin/server.mjs"
+      ],
+      "env": {
+        "LIVE_ARCH_HTML": "${PLUGIN_ROOT}/ui/index.html",
+        "LIVE_ARCH_WORKSPACE": "${PLUGIN_ROOT}/demo-project"
+      }
+    }
+  }
+}

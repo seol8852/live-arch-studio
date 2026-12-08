@@ -1,0 +1,16 @@
+{
+  "live-arch-tracker": {
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file|read_file|run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ../../hooks/track-hook.mjs",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

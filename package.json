@@ -1,0 +1,13 @@
+{
+  "name": "live-arch-studio",
+  "version": "2.0.0",
+  "description": "Portable real-time codebase architecture and AI agent workflow visualizer (Antigravity Side-Pane MCP App + Standalone Web Dashboard).",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server/web-server.mjs",
+    "mcp": "node mcp-plugin/server.mjs"
+  }
+}
